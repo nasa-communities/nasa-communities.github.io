@@ -182,7 +182,7 @@ th:nth-child(5), td:nth-child(5) { width: 620px; }
 {: .table}
 <br>
 
-### Snap and Share Topics 2026
+### Snap and Share Topics 2027
 <style>
 table {
   border-collapse: collapse;
@@ -207,18 +207,20 @@ th:nth-child(2), td:nth-child(2) {
   word-wrap: break-word; /* Allows text to wrap */
 }
 </style>
-| Month | Topic                |
-|-------|----------------------|
-| Jan   | Fire                 |
-| Feb   | Yellow               |
-| Mar   | Urban                |
-| Apr   | Paths                |
-| May   | Flowing water        |
-| Jun   | Birds                |
-| Jul   | Sports and events    |
-| Aug   | People at work       |
-| Sep   | "What is this"       |
-| Oct   | Travel               |
+| Month | Topic                                              |
+|-------|----------------------------------------------------|
+| Jan   | Desolation                                          |
+| Feb   | Purple/Violet                                       |
+| Mar   | Heavily Edited                                      |
+| Apr   | Tilted Horizon (Dutch Angle)                        |
+| May   | Bicycles                                            |
+| Jun   | Big and Small                                       |
+| Jul   | Life at Goddard                                     |
+| Aug   | Let's Go Fishing                                    |
+| Sep   | Wabi Sabi (Beauty in Imperfection and Transience)   |
+| Oct   | Obscured View (Fog/Mist/Hazy Glass)                 |
+| Nov   | N/A – Thanksgiving                                  |
+| Dec   | N/A – December Holidays                             |
 {: style="width: 65%;"}
 <br>
 ***Snap & Share:** Members may upload up to 5 photos to the Flickr site (add them to the appropriate Snap & Share set and include your name in the description). Remember that these photos are potential choices for the cafeteria display!
