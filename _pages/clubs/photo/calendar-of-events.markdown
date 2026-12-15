@@ -58,6 +58,32 @@ th:nth-child(3), td:nth-child(3) { width: 220px; }
 th:nth-child(4), td:nth-child(4) { width: 140px; }
 th:nth-child(5), td:nth-child(5) { width: 620px; }
 </style>
+
+#### January 2027
+
+| Date | Type        | Topic<br/>(Speaker/Leader)                     | Featured<br/>Photographer | Notes |
+|------|-------------|------------------------------------------------|---------------------------|-------|
+| 13    | Meeting     | *Restoring Old Photographs - Emily Beckman*                         | *Gabby Araiza*                   | **12-1pm<br/>Hybrid: B. 36/C202 & Microsoft Teams (link sent to club members)** |
+| 27   | Snap & Share| *Desolation*                        |                           | **12-1pm<br/>Hybrid: B. 36/C202 & Microsoft Teams (link sent to club members)** |
+{: .table}
+
+#### February 2027
+
+| Date | Type        | Topic<br/>(Speaker/Leader)                     | Featured<br/>Photographer | Notes |
+|------|-------------|------------------------------------------------|---------------------------|-------|
+| 10    | Meeting     | *TBD*                         | *Lee Bernard*                   | **12-1pm<br/>Hybrid: B. 36/C202 & Microsoft Teams (link sent to club members)** |
+| 24   | Snap & Share| *Purple/Violet*                        |                           | **12-1pm<br/>Hybrid: B. 36/C202 & Microsoft Teams (link sent to club members)** |
+| 1 - 28   | Event| BINGO game                        |                           | *Rules sent to club members* |
+{: .table}
+
+#### March 2027
+
+| Date | Type        | Topic<br/>(Speaker/Leader)                     | Featured<br/>Photographer | Notes |
+|------|-------------|------------------------------------------------|---------------------------|-------|
+| 10    | Meeting     | *BINGO Game Recap - Bill Dusterwald*                         | *Maryam Bakhtiari-nejad*                   | Bill Dusterwald will go over the BINGO game entries, reviewing the submitted photos and offering his feedback along the way.<br>**12-1pm<br/>Hybrid: B. 36/C202 & Microsoft Teams (link sent to club members)** |
+| 24   | Snap & Share| *Heavily Edited*                        |                           | **12-1pm<br/>Hybrid: B. 36/C202 & Microsoft Teams (link sent to club members)** |
+{: .table}
+
 <!--
 
 #### September 2025
