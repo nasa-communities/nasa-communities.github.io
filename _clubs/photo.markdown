@@ -65,7 +65,7 @@ The Goddard Photo Club is a member of the [![Maryland Photography Alliance](/ima
 
  - #### March 10, 2027 - Meeting
 
-   Topic: **TBD** <br>
+   Topic: **BINGO Game Recap - Bill Dusterwald** <br>
    Featured Photographer: **Maryam Bakhtiari-nejad** <br>
    (12-1pm, Hybrid: B. 36/C202 and Teams)
 
