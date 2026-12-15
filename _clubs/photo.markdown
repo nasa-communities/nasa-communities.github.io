@@ -40,6 +40,40 @@ The Goddard Photo Club is a member of the [![Maryland Photography Alliance](/ima
 
 ## Upcoming Events
 ---
+- #### January 13, 2027 - Meeting
+
+  Topic: **Restoring Old Photographs** by Emily Beckman <br>
+  Featured Photographer: **Gabby Araiza** <br>
+  (12-1pm, Hybrid: B. 36/C202 and Teams)
+
+- #### January 27, 2027 - Snap & Share
+
+  Topic: **Desolation** <br>
+   (12-1pm, Hybrid: B. 36/C202 and Teams)
+
+
+- #### February 10, 2027 - Meeting
+
+  Topic: **TBD** <br>
+  Featured Photographer: **Lee Bernard** <br>
+  (12-1pm, Hybrid: B. 36/C202 and Teams)
+
+- #### February 24, 2027 - Snap & Share
+
+  Topic: **Purple/Violet** <br>
+  (12-1pm, Hybrid: B. 36/C202 and Teams)
+
+ - #### March 10, 2027 - Meeting
+
+   Topic: **TBD** <br>
+   Featured Photographer: **Maryam Bakhtiari-nejad** <br>
+   (12-1pm, Hybrid: B. 36/C202 and Teams)
+
+- #### March 24, 2027 - Snap & Share
+
+  Topic: **Heavily Edited** <br>
+  (12-1pm, Hybrid: B. 36/C202 and Teams)
+
 <!--- #### February 25, 2026 - Snap & Share
 
   **Topic:** Yellow<br>
@@ -132,7 +166,7 @@ The Goddard Photo Club is a member of the [![Maryland Photography Alliance](/ima
 
   Topic: **Travel** <br>
   (12-1pm, Hybrid: B. 36/C202 and Teams)
--->  
+  
 - #### November 12, 2026 - Meeting
 
   Topic: **How to maintain your camera** by Arian Taliverdi from District Camera <br>
@@ -144,7 +178,7 @@ The Goddard Photo Club is a member of the [![Maryland Photography Alliance](/ima
    Topic: **Gadgets** (all) <br>
    Featured Photographer: **Rodney Coleman** <br>
    (12-1pm, Hybrid: B. 36/C202 and Teams)
-
+-->
 ---
 
 ## Featured Photos
