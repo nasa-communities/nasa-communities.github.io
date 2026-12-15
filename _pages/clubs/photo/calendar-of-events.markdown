@@ -189,7 +189,6 @@ th:nth-child(5), td:nth-child(5) { width: 620px; }
 | 14    | Meeting     | *Club discussion on camera shopping<br/>Elections*                         | *N/A*                   | Photo Club will a discussion on camera shopping and will have its elections<br/>**12:00am-1pm<br/>Hybrid: B. 36/C202 & Microsoft Teams (link sent to club members)** |
 | 28   | Snap & Share| *Travel*                        |                           | **12-1pm<br/>Hybrid: B. 36/C202 & Microsoft Teams (link sent to club members)** |
 {: .table}
--->
 
 #### November 2026
 
@@ -206,6 +205,7 @@ th:nth-child(5), td:nth-child(5) { width: 620px; }
 | 9    | Meeting     | *Club discussion on gadgets*                         | *N/A*                   | Photo Club will have a discussion on photography gadgets <br/>**12:00am-1pm<br/>Hybrid: B. 36/C202 & Microsoft Teams (link sent to club members)** |
 | 23   | Snap & Share| *N/A*                        |                           | **No meeting - Happy Holidays!** |
 {: .table}
+-->
 <br>
 
 ### Snap and Share Topics 2027
