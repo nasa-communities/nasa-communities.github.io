@@ -86,7 +86,7 @@ anchors:
 - [Flip the Composition](https://drive.google.com/uc?export=download&id=10lD3u_sSBQSsgqJJLPDG-BfSwU6qc6Jc) (PPTX) (Bill Dusterwald, Aug 9, 2023)
 - ["Her Helm" Photo Project](https://drive.google.com/uc?export=download&id=1wRkHoWLieW3fQx4geQDL6NiYlUNwy3yp) (PDF) (Kristin Rutkowski, July 12, 2023)
 - [Photomerge for PSE](https://drive.google.com/uc?export=download&id=1sCex4G0gbdr9sPClyrmMWUoqNSbNPi56) (PPTX) (Scott Hull, May 10, 2023)
-- [Solargraphs](https://nasa-my.sharepoint.com/:v:/g/personal/ebeckman_ndc_nasa_gov1/EfFvyKkdMeZGiE72cOycFWYBr1jXQyDU86cd_Y1CQx0GEQ) (Teams recording, internal only) (Geneviève de Messieres, April 12, 2023)
+- [Solargraphs](https://youtu.be/Y31jdHkZyzw) (Geneviève de Messieres, April 12, 2023)
 - [Light Painting](https://drive.google.com/uc?export=download&id=1mz1b1n77JSba_T76IcH_ToHHaDeBtCAc) (PPTX) (Karen Smale, March 8, 2023)
 - [Inexpensive Underwater Photography](https://drive.google.com/uc?export=download&id=1As56sBtpD9t-VQDSBqjmASwlygLgqiJR) (Scott Hull, February 8, 2023)  
   [Presentation Video](https://nasa.sharepoint.com/:v:/r/teams/GoddardPhotoCLub/Shared%20Documents/General/Meeting%20Recordings/Photo%20Club%20Meeting-20230208_Underwater_SHull-Meeting%20Recording.mp4?csf=1&web=1&e=KHdcfw) (internal link)
