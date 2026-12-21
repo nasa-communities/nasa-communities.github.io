@@ -47,7 +47,26 @@ To upload your photographs to our [Flickr website](https://www.flickr.com/photos
   - [Service Photo](https://servicephoto.com/) (Baltimore) 
   - [District Camera](https://www.districtcamera.com/) (DC & Burke, VA; Eldar Verdi, owner, spoke to the Club in Oct 2020)
 
-- [**Print Lab Resources**](https://printlabs.html)
+- **Print Lab Resources**
+  This is not an exhaustive list but was compiled by club members' recommendations.
+
+  - [Nation’s Photo Lab](https://www.nationsphotolab.com/) (Several people mentioned: “They are local and VERY RESPONSIVE”)
+  - [U Photo](https://www.uphoto.com/) (“On Ammendale Road between Muirkirk Road and Old Gunpowder Road… I usually load my photos onto their web site, then pick them up in person…. They’re conscientious and pleasant to deal with.”)
+  - [Walmart](https://photos3.walmart.com/) (“I am happy with the results, convenience, and cost")
+  - [CVS](https://www.cvs.com/photo) or [Walgreens](https://photo.walgreens.com/) (Pretty fast)
+  - [Shutterfly (formerly Costco Photo)](https://www.shutterfly.com/costco/) *(Note: Costco transitioned its photo services to Shutterfly in 2023, though Costco members receive a discount. Past members noted great prices but advised turning off auto-correct and lightening images before submitting, as well as noting mixed results with subtle black and white prints.)*
+  - [Artsy Couture](https://www.artsycouture.com/) (“A little more expensive than Costco and also a little better.”)
+  - [Bay Photo](https://bayphoto.com/) (“Higher end printing, large selection of papers, including archival paper. Excellent black and white printing.”)
+  - [District Photo](https://www.districtphoto.com/) ("If you really want local; they do have a tiny store front, they do tons of commercial work")
+  - [Mpix](https://www.mpix.com/) ("Good consumer level print lab")
+  - [Printique](https://www.printique.com/) (Formerly AdoramaPix; highly rated for premium lay-flat photo books and high-quality paper)
+  - [Blurb](https://www.blurb.com/) (Great for photo books, especially popular for its direct integration with Adobe Lightroom)
+  - [Mixbook](https://www.mixbook.com/) (Very popular consumer alternative with highly customizable photo book design software)
+  - [Artifact Uprising](https://www.artifactuprising.com/) (High-end, premium photo books known for a minimalist aesthetic and quality materials)
+  - [Kubus Photo Service](https://www.kubusphoto.com/mail-in-film-developing-maryland) (Brooklyn, since 1994; develops and scans C-41 color and black and white 35mm and 120 film by mail, with a free prepaid label on 4+ rolls.)
+
+Club members can add to this list by contacting the webmaster.
+  - 
 
 - **How to find exhibits/galleries**
   - [Entrythingy.com](https://entrythingy.com/) - You can search Calls for Artists by region
