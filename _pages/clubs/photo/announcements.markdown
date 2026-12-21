@@ -29,6 +29,7 @@ anchors:
 
 #### Recent Meeting Announcement Slides
 
+- [2026 December 9](https://drive.google.com/file/d/1O2iIS_XWdp22YcGIGQGXP-3ducltZO-R/view?usp=sharing)
 - [2026 October 28](https://drive.google.com/file/d/1LmyVFU1niwfXGtGCl-JgdDd7gq-EID3-/view?usp=sharing)
 - [2026 September 9](https://docs.google.com/presentation/d/12aYTXnKNCU5ezro-fYMBPXm5lLm5Po_P/edit?usp=sharing&ouid=100563789903182733599&rtpof=true&sd=true)
 - [2026 June 10](https://drive.google.com/file/d/1FQz0GaSVQ-ZavYLXoJ1EGSJ_M0cOTLYP/view?usp=sharing)
