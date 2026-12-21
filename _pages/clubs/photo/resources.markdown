@@ -65,8 +65,6 @@ To upload your photographs to our [Flickr website](https://www.flickr.com/photos
   - [Artifact Uprising](https://www.artifactuprising.com/) (High-end, premium photo books known for a minimalist aesthetic and quality materials)
   - [Kubus Photo Service](https://www.kubusphoto.com/mail-in-film-developing-maryland) (Brooklyn, since 1994; develops and scans C-41 color and black and white 35mm and 120 film by mail, with a free prepaid label on 4+ rolls.)
 
-Club members can add to this list by contacting the webmaster.
-
 - **How to find exhibits/galleries**
   - [Entrythingy.com](https://entrythingy.com/) - You can search Calls for Artists by region
   - [mdfedart.com](https://mdfedart.com/) - Annapolis area
@@ -124,6 +122,6 @@ To use any equipment, you must be a paid member. We have the following:
   - "50 Portrait Lighting Techniques for pictures that sell" by John Hart (1983)
   - "How to Photograph Women Beautifully" by J. Barry O'Rourke (1986)
 
-Club members can add to this list by contacting the [webmaster](mailto:olha.asmolova@nasa.gov).
+Club members can add to these lists by contacting the [webmaster](mailto:olha.asmolova@nasa.gov).
 
 ---
