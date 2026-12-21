@@ -48,8 +48,8 @@ To upload your photographs to our [Flickr website](https://www.flickr.com/photos
   - [District Camera](https://www.districtcamera.com/) (DC & Burke, VA; Eldar Verdi, owner, spoke to the Club in Oct 2020)
 
 - **Print Lab Resources**
-  This is not an exhaustive list but was compiled by club members' recommendations.
 
+  This is not an exhaustive list but was compiled by club members' recommendations.
   - [Nation’s Photo Lab](https://www.nationsphotolab.com/) (Several people mentioned: “They are local and VERY RESPONSIVE”)
   - [U Photo](https://www.uphoto.com/) (“On Ammendale Road between Muirkirk Road and Old Gunpowder Road… I usually load my photos onto their web site, then pick them up in person…. They’re conscientious and pleasant to deal with.”)
   - [Walmart](https://photos3.walmart.com/) (“I am happy with the results, convenience, and cost")
@@ -66,6 +66,7 @@ To upload your photographs to our [Flickr website](https://www.flickr.com/photos
   - [Kubus Photo Service](https://www.kubusphoto.com/mail-in-film-developing-maryland) (Brooklyn, since 1994; develops and scans C-41 color and black and white 35mm and 120 film by mail, with a free prepaid label on 4+ rolls.)
 
 Club members can add to this list by contacting the webmaster.
+
 - **How to find exhibits/galleries**
   - [Entrythingy.com](https://entrythingy.com/) - You can search Calls for Artists by region
   - [mdfedart.com](https://mdfedart.com/) - Annapolis area
